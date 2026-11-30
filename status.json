@@ -1,20 +1,20 @@
 {
-  "updated_at_utc": "2026-11-30T04:58:00Z",
+  "updated_at_utc": "2026-11-30T07:06:15Z",
   "channel": {
     "name": "Stickystory",
     "handle": "@Stickystory-r1h",
     "id": "UCJ3lB8pncIka4keaOkcQfWA",
-    "subscribers": 1,
+    "subscribers": 2,
     "ypp_sub_goal": 1000,
     "watch_hours_28d": 0.0,
     "ypp_watch_goal": 4000,
-    "total_views": 144,
+    "total_views": 320,
     "public_videos": 7,
-    "private_videos": 1,
-    "autopilot_status": "PRODUCING EP. 5",
+    "private_videos": 3,
+    "autopilot_status": "EP. 5 UPLOADED ✓",
     "cron_schedule_utc": "15:00",
     "cron_schedule_wib": "22:00 WIB",
-    "last_run_id": "46352956648"
+    "last_run_id": "46371133169"
   },
   "links": {
     "youtube_studio": "https://studio.youtube.com/channel/UCJ3lB8pncIka4keaOkcQfWA/videos/upload",
@@ -24,6 +24,28 @@
   },
   "videos": [
     {
+      "id": "SGTPotShEGM",
+      "title": "You Think YOUR 9-to-5 Is Tough? What Ancient Humans Did All Day!",
+      "format": "short",
+      "privacy": "public",
+      "views": 132,
+      "likes": 0,
+      "comments": 0,
+      "episode": "Ep. 1",
+      "action": "🔥 Viral traction (132 views)! Tautkan Related Video ke Ep. 1 Full!"
+    },
+    {
+      "id": "WRuJM4XFvdQ",
+      "title": "How People Beat Boredom From Cavemen to 2050 (60s!)",
+      "format": "short",
+      "privacy": "public",
+      "views": 96,
+      "likes": 0,
+      "comments": 0,
+      "episode": "Ep. 2",
+      "action": "🔥 Melonjak ke 96 views! Tautkan Related Video ke Ep. 2 Full!"
+    },
+    {
       "id": "dydhkezzqnE",
       "title": "The Day Napoleon Was Defeated by an Army of Fluffy Bunnies",
       "format": "short",
@@ -32,18 +54,7 @@
       "likes": 1,
       "comments": 0,
       "episode": "Ep. 3",
-      "action": "Top Short! Tautkan Related Video ke Ep. 3 Full"
-    },
-    {
-      "id": "SGTPotShEGM",
-      "title": "You Think YOUR 9-to-5 Is Tough? What Ancient Humans Did All Day!",
-      "format": "short",
-      "privacy": "public",
-      "views": 41,
-      "likes": 0,
-      "comments": 0,
-      "episode": "Ep. 1",
-      "action": "Tautkan Related Video ke Ep. 1 Full"
+      "action": "Tautkan Related Video ke Ep. 3 Full"
     },
     {
       "id": "G_9-iZWSXss",
@@ -57,15 +68,15 @@
       "action": "Pantau CTR 48 jam; siap tes Thumbnail 2"
     },
     {
-      "id": "WRuJM4XFvdQ",
-      "title": "How People Beat Boredom From Cavemen to 2050 (60s!)",
-      "format": "short",
+      "id": "uZY2H6wSQEA",
+      "title": "The Bizarre 1807 Rabbit Hunt That Humiliated Napoleon",
+      "format": "full",
       "privacy": "public",
-      "views": 12,
-      "likes": 0,
-      "comments": 0,
-      "episode": "Ep. 2",
-      "action": "Tautkan Related Video ke Ep. 2 Full"
+      "views": 2,
+      "likes": 2,
+      "comments": 1,
+      "episode": "Ep. 3",
+      "action": "2 likes + 1 comment — pin komentar diskusi!"
     },
     {
       "id": "bp-cz0e9tfY",
@@ -73,21 +84,10 @@
       "format": "short",
       "privacy": "public",
       "views": 2,
-      "likes": 0,
+      "likes": 1,
       "comments": 0,
       "episode": "Ep. 4",
       "action": "Tautkan ke Ep. 4 Full begitu dipublish!"
-    },
-    {
-      "id": "uZY2H6wSQEA",
-      "title": "The Bizarre 1807 Rabbit Hunt That Humiliated Napoleon",
-      "format": "full",
-      "privacy": "public",
-      "views": 1,
-      "likes": 1,
-      "comments": 1,
-      "episode": "Ep. 3",
-      "action": "Ada 1 like + 1 comment — pin komentar diskusi!"
     },
     {
       "id": "6x2suto-n-Y",
@@ -95,10 +95,32 @@
       "format": "full",
       "privacy": "public",
       "views": 0,
-      "likes": 0,
+      "likes": 1,
       "comments": 0,
       "episode": "Ep. 2",
-      "action": "Coba swap ke Thumbnail 2 jika <20 views"
+      "action": "Sudah ada 1 like — hubungkan dari Short Ep. 2 (96 views)!"
+    },
+    {
+      "id": "Vrp8ytsND3k",
+      "title": "They Locked the Suspect in Solitary — Then Another Letter Arrived (Circleville Mystery)",
+      "format": "full",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "episode": "Ep. 5",
+      "action": "🚀 BARU AUTO-UPLOAD OLEH NOVA! Siap klik Publish/Schedule di Studio!"
+    },
+    {
+      "id": "RvnT7iBdwKE",
+      "title": "They Locked the Suspect in Solitary — Then Another Letter Arrived! #Shorts",
+      "format": "short",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "episode": "Ep. 5",
+      "action": "🚀 BARU AUTO-UPLOAD OLEH NOVA! Publish + tautkan ke Ep. 5 Full!"
     },
     {
       "id": "3L9IPWEsGuM",
@@ -109,18 +131,19 @@
       "likes": 0,
       "comments": 0,
       "episode": "Ep. 4",
-      "action": "MASIH PRIVATE — Klik Publish / Schedule di YouTube Studio!"
+      "action": "Siap klik Publish / Schedule di YouTube Studio!"
     }
   ],
   "queue": [
-    { "ep": "Ep. 1", "title": "What Did Ancient Humans Do All Day?", "status": "uploaded", "detail": "Full 16:9 + Short 9:16 live" },
-    { "ep": "Ep. 2", "title": "How Humans Beat Boredom: Ancient Times to 2050", "status": "uploaded", "detail": "Full 16:9 + Short 9:16 live" },
-    { "ep": "Ep. 3", "title": "The Day Napoleon Was Attacked by Bunnies (1807 · 3D)", "status": "uploaded", "detail": "Full 16:9 + 3D Short (69 views)" },
+    { "ep": "Ep. 1", "title": "What Did Ancient Humans Do All Day?", "status": "uploaded", "detail": "Full (19 views) + Short (132 views 🔥)" },
+    { "ep": "Ep. 2", "title": "How Humans Beat Boredom: Ancient Times to 2050", "status": "uploaded", "detail": "Full + Short (96 views 🔥)" },
+    { "ep": "Ep. 3", "title": "The Day Napoleon Was Attacked by Bunnies (1807 · 3D)", "status": "uploaded", "detail": "Full (2 likes) + 3D Short (69 views)" },
     { "ep": "Ep. 4", "title": "The Denver Spider-Man (1941 · Noir 3D Cinema)", "status": "ready_to_publish", "detail": "Short public · Full siap klik Publish" },
-    { "ep": "Ep. 5", "title": "The Circleville Letters (Ohio, 1976–1994 · 3D)", "status": "in_production", "detail": "Sedang dirender 24fps + auto-upload YouTube!" }
+    { "ep": "Ep. 5", "title": "The Circleville Letters (Ohio, 1976–1994 · 3D)", "status": "ready_to_publish", "detail": "Full + Thumbnail + SRT + Short BARU di-upload otomatis oleh Nova!" },
+    { "ep": "Ep. 6", "title": "The Great Emu War (Australia, 1932 · Comedy 3D)", "status": "in_production", "detail": "Top pick Zara selanjutnya (CTR 95 · follow-up Napoleon!)" }
   ],
   "viral_stories": [
-    { "slot": "Ep. 5", "title": "They Locked the Suspect in Solitary — Then Another Letter Arrived", "ctr": 96, "rpm": "$7–$12", "pillar": "Plot-Twist Mystery", "status": "PRODUCING NOW" },
+    { "slot": "Ep. 5", "title": "They Locked the Suspect in Solitary — Then Another Letter Arrived", "ctr": 96, "rpm": "$7–$12", "pillar": "Plot-Twist Mystery", "status": "UPLOADED ✓" },
     { "slot": "Ep. 6", "title": "The Day Australia Declared War on 20,000 Emus — And Lost Twice", "ctr": 95, "rpm": "$5–$9", "pillar": "Hilarious History", "status": "NEXT UP" },
     { "slot": "Ep. 7", "title": "How One Con Artist Sold the Eiffel Tower for Scrap — TWICE", "ctr": 94, "rpm": "$6–$10", "pillar": "Heist & Con", "status": "QUEUED" },
     { "slot": "Ep. 8", "title": "The 18th-Century Spy Who Ate Everything (Tarrare True Case)", "ctr": 93, "rpm": "$6–$10", "pillar": "Bizarre History", "status": "QUEUED" },
