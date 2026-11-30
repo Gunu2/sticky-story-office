@@ -135,18 +135,18 @@ const AGENTS = [
     id: "nova",
     name: "Nova",
     gender: "female",
-    role: "YouTube Autopilot AI (24/7 Cloud)",
+    role: "YouTube Autopilot & Comment Host AI",
     homeStation: "autopilotDesk",
     huddleSeat: "huddle4",
     color: "#c77d1a",
     accessory: "visor",
-    sprintLabel: "Auto-Upload Ep. 5 Standby",
-    progress: 96,
-    taskDesc: "Terhubung resmi via OAuth2 ke @Stickystory-r1h. Begitu Raka & Bima selesai render Ep. 5, langsung auto-upload Full + Short ke YouTube Studio!",
-    workQuotes: ["Siap auto-upload Ep. 5! 🚀", "OAuth2 LIVE · 8 video ✓", "Anti-dobel Ep. 1-4 aktif!", "Tarik laporan YPP harian"],
-    coffeeQuotes: ["Charging di Coffee Bar ⚡", "Cek kuota YouTube API...", "Server cloud dingin & aman"],
-    meetingQuotes: ["Begitu render kelar, langsung upload!", "Cron 22:00 WIB standby!", "Data live sudah sinkron!"],
-    boardQuotes: ["Target: 1.000 Subs!", "Jalan menuju 4.000 jam!"]
+    sprintLabel: "Auto-Upload + Reply Komen 💬",
+    progress: 98,
+    taskDesc: "Terhubung resmi via OAuth2 ke @Stickystory-r1h: auto-upload Ep. 5, membalas komentar penonton secara ramah (anti-spam & anti-dobel), dan kirim email otomatis HANYA kalau ada error!",
+    workQuotes: ["Balesin komen penonton! 💬", "Ep. 5 sudah auto-upload ✓", "Email otomatis kalau error!", "Pantau 10 video & 320 views"],
+    coffeeQuotes: ["Charging di Coffee Bar ⚡", "Cek komentar baru tiap hari...", "Server cloud dingin & aman"],
+    meetingQuotes: ["Komen baru dibales otomatis! 💬", "Cron 22:00 WIB standby!", "Data live sudah sinkron!"],
+    boardQuotes: ["Target: 1.000 Subs!", "Engagement naik 2x lipat!"]
   }
 ];
 
