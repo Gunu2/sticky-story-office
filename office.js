@@ -131,7 +131,7 @@ const AGENTS = [
   }
 ];
 
-// Initialize runtime agent state
+// Initialize runtime agent state (mix of sitting/working, walking, and coffee bar immediately on load!)
 AGENTS.forEach((a, idx) => {
   const st = STATIONS[a.homeStation];
   a.x = st.x;
@@ -141,13 +141,24 @@ AGENTS.forEach((a, idx) => {
   a.stationKey = a.homeStation;
   a.path = [];
   a.speed = 1.65 + (idx % 3) * 0.14;
-  a.timer = 180 + idx * 95;
+  a.timer = 150 + idx * 75;
   a.bubble = a.workQuotes[0];
   a.bubbleTimer = 260;
   a.carryProp = st.prop;
   a.walkPhase = idx * 1.1;
   a.workPhase = idx * 0.8;
 });
+
+// Start Nadia actively walking from Huddle Table -> Writers' Alcove, and Bima grabbing coffee!
+AGENTS[0].x = 260;
+AGENTS[0].y = 330;
+sendAgentToStation(AGENTS[0], "writerDesk", "Bawa naskah Ep. 5 ke meja!");
+AGENTS[3].x = 126;
+AGENTS[3].y = 520;
+AGENTS[3].state = "COFFEE_BREW";
+AGENTS[3].stationKey = "coffeeBar";
+AGENTS[3].timer = 110;
+AGENTS[3].bubble = "Kopi dulu sebelum edit Short ☕";
 
 // Studio Cat "Ink" — sleeps on lounge rug and occasionally wanders!
 const STUDIO_CAT = {
@@ -514,18 +525,24 @@ function drawFloorAndWalls(pal) {
   drawRoundedRect(764, 468, 314, 182, 16);
   ctx.fill();
 
-  // Room name floor plaques
+  // Central Gallery / Reference Bookshelf & Water Cooler Rug
+  ctx.fillStyle = "rgba(52, 92, 125, 0.08)";
+  drawRoundedRect(530, 294, 520, 120, 16);
+  ctx.fill();
+
+  // Room name floor plaques (placed cleanly at bottom-left of each rug so speech bubbles never overlap)
   const labels = [
-    ["WRITERS' ALCOVE", 68, 118],
-    ["3D CINEMA SUITE", 426, 118],
-    ["SOUND & LIP-SYNC BOOTH", 796, 116],
-    ["HUDDLE & STORYBOARD", 82, 292],
-    ["COFFEE BAR & LOUNGE", 60, 486],
-    ["9:16 SHORTS BAY", 438, 488],
-    ["YOUTUBE AUTOPILOT OPS", 780, 488]
+    ["WRITERS' ALCOVE", 68, 217],
+    ["3D CINEMA SUITE", 426, 217],
+    ["SOUND & LIP-SYNC BOOTH", 796, 223],
+    ["HUDDLE & STORYBOARD", 82, 415],
+    ["STUDIO ARCHIVE & WATER BAR", 548, 405],
+    ["COFFEE BAR & LOUNGE", 60, 643],
+    ["9:16 SHORTS BAY", 438, 641],
+    ["YOUTUBE AUTOPILOT OPS", 780, 641]
   ];
   ctx.font = "700 10px 'JetBrains Mono', monospace";
-  ctx.fillStyle = studioMood === "night" ? "rgba(255,248,236,0.58)" : "rgba(68,54,40,0.58)";
+  ctx.fillStyle = studioMood === "night" ? "rgba(255,248,236,0.58)" : "rgba(68,54,40,0.62)";
   labels.forEach(([txt, x, y]) => ctx.fillText(txt, x, y));
 }
 
@@ -749,6 +766,57 @@ function drawOfficeFurniture(pal) {
   ctx.fillRect(416, 305, 38, 3);
   ctx.fillStyle = "#2f7553";
   ctx.fillRect(416, 314, 30, 3);
+
+  // 4b. Central Studio Archive Bookshelf, Episode Display & Water Cooler
+  // Wooden archive credenza with colorful history books
+  ctx.fillStyle = "rgba(34,28,24,0.12)";
+  drawRoundedRect(566, 319, 152, 34, 6);
+  ctx.fill();
+  ctx.fillStyle = "#9c7046";
+  ctx.strokeStyle = "#624328";
+  ctx.lineWidth = 2;
+  drawRoundedRect(562, 314, 152, 34, 6);
+  ctx.fill();
+  ctx.stroke();
+  const bookColors = ["#c45530", "#345c7d", "#2f7553", "#d98e2b", "#7b4b8a", "#c45530", "#345c7d", "#2f7553"];
+  bookColors.forEach((bc, bi) => {
+    ctx.fillStyle = bc;
+    ctx.fillRect(574 + bi * 16, 321, 11, 20);
+  });
+
+  // Episode 1-4 Mini Wall Display Table (showing published episodes!)
+  ctx.fillStyle = "#f9f4e8";
+  ctx.strokeStyle = "#8a7054";
+  ctx.lineWidth = 2;
+  drawRoundedRect(756, 312, 168, 52, 8);
+  ctx.fill();
+  ctx.stroke();
+  const epBadges = [["EP1", "#2f7553"], ["EP2", "#345c7d"], ["EP3", "#c45530"], ["EP4", "#c77d1a"]];
+  epBadges.forEach(([lbl, col], ei) => {
+    ctx.fillStyle = col;
+    drawRoundedRect(768 + ei * 38, 322, 32, 22, 4);
+    ctx.fill();
+    ctx.fillStyle = "#fffdf8";
+    ctx.font = "700 9px 'JetBrains Mono', monospace";
+    ctx.textAlign = "center";
+    ctx.fillText(lbl, 784 + ei * 38, 336);
+  });
+  ctx.textAlign = "left";
+  ctx.fillStyle = "#685d53";
+  ctx.font = "600 9px 'Plus Jakarta Sans', sans-serif";
+  ctx.fillText("4 Episodes + 4 Shorts Live · Ep. 5 Next", 768, 357);
+
+  // Water Cooler
+  ctx.fillStyle = "#eef6fb";
+  ctx.strokeStyle = "#5f7d95";
+  ctx.lineWidth = 1.8;
+  drawRoundedRect(962, 316, 28, 34, 6);
+  ctx.fill();
+  ctx.stroke();
+  ctx.fillStyle = "#7cc4f0";
+  ctx.beginPath();
+  ctx.arc(976, 325, 9, 0, Math.PI * 2);
+  ctx.fill();
 
   // 5. Coffee Bar & Studio Lounge (Bottom Left)
   // Espresso counter
