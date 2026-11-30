@@ -1,0 +1,122 @@
+{
+  "updated_at_utc": "2026-11-30T04:23:00Z",
+  "channel": {
+    "name": "Stickystory",
+    "handle": "@Stickystory-r1h",
+    "id": "UCJ3lB8pncIka4keaOkcQfWA",
+    "subscribers": 1,
+    "ypp_sub_goal": 1000,
+    "watch_hours_28d": 0.0,
+    "ypp_watch_goal": 4000,
+    "total_views": 144,
+    "public_videos": 7,
+    "private_videos": 1,
+    "autopilot_status": "ONLINE",
+    "cron_schedule_utc": "15:00",
+    "cron_schedule_wib": "22:00 WIB",
+    "last_run_id": "46352956648"
+  },
+  "links": {
+    "youtube_studio": "https://studio.youtube.com/channel/UCJ3lB8pncIka4keaOkcQfWA/videos/upload",
+    "youtube_channel": "https://www.youtube.com/channel/UCJ3lB8pncIka4keaOkcQfWA",
+    "github_actions": "https://github.com/Gunu2/ink-explainer-maker/actions/workflows/youtube_autopilot.yml",
+    "drive_folder": "https://drive.google.com/drive/folders/1atmOgvEnhNumOuYzU7V357RujzuSo_q2"
+  },
+  "videos": [
+    {
+      "id": "dydhkezzqnE",
+      "title": "The Day Napoleon Was Defeated by an Army of Fluffy Bunnies",
+      "format": "short",
+      "privacy": "public",
+      "views": 69,
+      "likes": 1,
+      "comments": 0,
+      "episode": "Ep. 3",
+      "action": "Top Short! Tautkan Related Video ke Ep. 3 Full"
+    },
+    {
+      "id": "SGTPotShEGM",
+      "title": "You Think YOUR 9-to-5 Is Tough? What Ancient Humans Did All Day!",
+      "format": "short",
+      "privacy": "public",
+      "views": 41,
+      "likes": 0,
+      "comments": 0,
+      "episode": "Ep. 1",
+      "action": "Tautkan Related Video ke Ep. 1 Full"
+    },
+    {
+      "id": "G_9-iZWSXss",
+      "title": "What History Books Skip: What Did Ancient Humans Do All Day?",
+      "format": "full",
+      "privacy": "public",
+      "views": 19,
+      "likes": 0,
+      "comments": 0,
+      "episode": "Ep. 1",
+      "action": "Pantau CTR 48 jam; siap tes Thumbnail 2"
+    },
+    {
+      "id": "WRuJM4XFvdQ",
+      "title": "How People Beat Boredom From Cavemen to 2050 (60s!)",
+      "format": "short",
+      "privacy": "public",
+      "views": 12,
+      "likes": 0,
+      "comments": 0,
+      "episode": "Ep. 2",
+      "action": "Tautkan Related Video ke Ep. 2 Full"
+    },
+    {
+      "id": "bp-cz0e9tfY",
+      "title": "Police Searched Every Room of the Locked House — Then Looked UP!",
+      "format": "short",
+      "privacy": "public",
+      "views": 2,
+      "likes": 0,
+      "comments": 0,
+      "episode": "Ep. 4",
+      "action": "Tautkan ke Ep. 4 Full begitu dipublish!"
+    },
+    {
+      "id": "uZY2H6wSQEA",
+      "title": "The Bizarre 1807 Rabbit Hunt That Humiliated Napoleon",
+      "format": "full",
+      "privacy": "public",
+      "views": 1,
+      "likes": 1,
+      "comments": 1,
+      "episode": "Ep. 3",
+      "action": "Ada 1 like + 1 comment — pin komentar diskusi!"
+    },
+    {
+      "id": "6x2suto-n-Y",
+      "title": "12 Eras of Human Fun in 13 Minutes — Ancient Times to 2050",
+      "format": "full",
+      "privacy": "public",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "episode": "Ep. 2",
+      "action": "Coba swap ke Thumbnail 2 jika <20 views"
+    },
+    {
+      "id": "3L9IPWEsGuM",
+      "title": "He Lived 27 Inches Above Their Ceiling for 9 Months (Denver 1941)",
+      "format": "full",
+      "privacy": "private",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "episode": "Ep. 4",
+      "action": "MASIH PRIVATE — Klik Publish / Schedule di YouTube Studio!"
+    }
+  ],
+  "queue": [
+    { "ep": "Ep. 1", "title": "What Did Ancient Humans Do All Day?", "status": "uploaded", "detail": "Full 16:9 + Short 9:16 live" },
+    { "ep": "Ep. 2", "title": "How Humans Beat Boredom: Ancient Times to 2050", "status": "uploaded", "detail": "Full 16:9 + Short 9:16 live" },
+    { "ep": "Ep. 3", "title": "The Day Napoleon Was Attacked by Bunnies (1807 · 3D)", "status": "uploaded", "detail": "Full 16:9 + 3D Short (69 views)" },
+    { "ep": "Ep. 4", "title": "The Denver Spider-Man (1941 · Noir 3D Cinema)", "status": "ready_to_publish", "detail": "Short public · Full siap klik Publish" },
+    { "ep": "Ep. 5", "title": "The Circleville Letters (Ohio, 1976–1994 · 3D)", "status": "in_production", "detail": "Script & 3D worlds next in queue" }
+  ]
+}

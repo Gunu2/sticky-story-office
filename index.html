@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sticky Story Virtual Office — Live AI Animation Studio</title>
+  <meta name="description" content="Kantor virtual interaktif Sticky Story Studio: pantau tim AI berjalan, duduk, merender 3D Cinema, mengedit Shorts, dan menjalankan YouTube Autopilot 24/7." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="studio-header">
+    <div class="header-inner">
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true">S</div>
+        <div class="brand-text">
+          <h1>Sticky Story Virtual Office</h1>
+          <div class="brand-sub">
+            <span class="live-dot" aria-hidden="true"></span>
+            <span id="headerChannel">Autopilot Online · @Stickystory-r1h</span>
+            <span>·</span>
+            <span id="headerSync">Synced 2026-11-30</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="header-controls">
+        <div class="clock-pill" aria-label="Studio Clock and Next Autopilot Run">
+          <span id="wibClock">--:--:-- WIB</span>
+          <span class="clock-sep">|</span>
+          <span id="cronCountdown">Next Cron --:--</span>
+        </div>
+
+        <div class="mood-group" role="group" aria-label="Studio Lighting Mood">
+          <button class="mood-btn active" data-mood="morning">Morning</button>
+          <button class="mood-btn" data-mood="golden">Golden</button>
+          <button class="mood-btn" data-mood="night">Night Shift</button>
+        </div>
+
+        <button id="allHandsBtn" class="btn-primary">Call Huddle</button>
+        <button id="backToWorkBtn" class="btn-secondary">All to Desks</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="workspace">
+    <!-- Left / Main Living Virtual Office Stage -->
+    <section class="stage-column" aria-label="Interactive Virtual Office Floor">
+      <div id="privateAlert" class="alert-strip">
+        <div class="alert-copy">
+          <strong>Siap Publish 1-Klik:</strong> Episode 4 Full (<em>Denver Spider-Man 1941</em>) masih berstatus <code>private</code> di YouTube Studio, sedangkan Short-nya sudah public!
+        </div>
+        <a id="privateAlertLink" class="alert-cta" href="https://youtu.be/3L9IPWEsGuM" target="_blank" rel="noopener">
+          Publish Ep. 4 Full ↗
+        </a>
+      </div>
+
+      <div class="office-frame">
+        <div class="office-toolbar">
+          <div class="toolbar-hint">
+            <strong>Klik agent</strong> untuk perintah langsung, atau <strong>klik lantai studio</strong> supaya agent terpilih berjalan ke sana.
+          </div>
+          <div class="toolbar-actions">
+            <button id="coffeeWaveBtn" class="chip-btn">☕ Coffee Break</button>
+            <button id="pauseOfficeBtn" class="chip-btn">⏸ Pause</button>
+          </div>
+        </div>
+
+        <div class="canvas-wrap">
+          <canvas id="studioCanvas" width="1120" height="680" aria-label="Interactive Sticky Story Virtual Office Floor"></canvas>
+        </div>
+
+        <div class="activity-bar" aria-live="polite">
+          <span class="activity-label">LIVE LOG</span>
+          <span id="activityFeed" class="activity-text">Nova terhubung via OAuth2 ke @Stickystory-r1h — memantau 8 video &amp; antrean harian.</span>
+        </div>
+      </div>
+
+      <div class="metrics-strip">
+        <article class="metric-tile">
+          <div class="metric-label">Subscribers</div>
+          <div id="metricSubs" class="metric-value">1</div>
+          <div class="metric-sub">Target YPP: 1.000</div>
+        </article>
+        <article class="metric-tile">
+          <div class="metric-label">Total Views (8 Video)</div>
+          <div id="metricViews" class="metric-value">144</div>
+          <div class="metric-sub good">Shorts: 124 views (86%)</div>
+        </article>
+        <article class="metric-tile">
+          <div class="metric-label">Top Performer</div>
+          <div id="metricTop" class="metric-value">69</div>
+          <div class="metric-sub">Napoleon Bunnies Short</div>
+        </article>
+        <article class="metric-tile">
+          <div class="metric-label">Daily Autopilot</div>
+          <div id="metricCron" class="metric-value">22:00</div>
+          <div class="metric-sub good">WIB · Anti-Dobel Aktif</div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Right Crew Inspector & Live YouTube Panel -->
+    <aside class="side-panel" aria-label="Studio Crew and Channel Control Panel">
+      <nav class="panel-tabs" role="tablist">
+        <button class="panel-tab active" data-panel="crew" role="tab" aria-selected="true">Crew (5)</button>
+        <button class="panel-tab" data-panel="channel" role="tab" aria-selected="false">YouTube (8)</button>
+        <button class="panel-tab" data-panel="queue" role="tab" aria-selected="false">Queue &amp; YPP</button>
+      </nav>
+
+      <div class="panel-body">
+        <!-- TAB 1: CREW INSPECTOR -->
+        <section id="panel-crew" class="panel-section">
+          <div class="inspector-card">
+            <div class="inspector-top">
+              <div>
+                <h2 id="inspName" class="inspector-name">Nova</h2>
+                <div id="inspRole" class="inspector-role">YouTube Autopilot AI · Mission Desk</div>
+              </div>
+              <span id="inspState" class="state-badge">WORKING</span>
+            </div>
+
+            <p id="inspTask" class="inspector-task">
+              Memantau channel @Stickystory-r1h via OAuth2 resmi, menjaga anti-dobel Ep. 1–4, dan siap upload Ep. 5 otomatis jam 22:00 WIB.
+            </p>
+
+            <div class="progress-row">
+              <span id="inspSprintLabel">Current Sprint</span>
+              <span id="inspPct">76%</span>
+            </div>
+            <div class="progress-track">
+              <div id="inspFill" class="progress-fill" style="width: 76%"></div>
+            </div>
+
+            <div class="command-grid">
+              <button class="cmd-btn" data-cmd="desk">💼 Sit &amp; Work</button>
+              <button class="cmd-btn" data-cmd="coffee">☕ Coffee Bar</button>
+              <button class="cmd-btn" data-cmd="meeting">📋 Huddle Seat</button>
+              <button class="cmd-btn" data-cmd="board">📝 Whiteboard</button>
+            </div>
+          </div>
+
+          <div class="roster-title">Studio Crew Roster</div>
+          <div id="rosterList" class="roster-list"></div>
+        </section>
+
+        <!-- TAB 2: LIVE YOUTUBE VIDEOS -->
+        <section id="panel-channel" class="panel-section hidden">
+          <div class="filter-bar">
+            <button class="filter-pill active" data-vfilter="all">Semua (8)</button>
+            <button class="filter-pill" data-vfilter="short">Shorts (4)</button>
+            <button class="filter-pill" data-vfilter="full">Full 16:9 (4)</button>
+          </div>
+          <div id="videoList" class="video-list"></div>
+        </section>
+
+        <!-- TAB 3: PRODUCTION QUEUE & YPP -->
+        <section id="panel-queue" class="panel-section hidden">
+          <div class="ypp-box">
+            <div class="ypp-title">Target Monetisasi YouTube Partner Program</div>
+            <div>
+              <div class="progress-row">
+                <span>Subscribers</span>
+                <span id="yppSubText">1 / 1,000 (0.1%)</span>
+              </div>
+              <div class="progress-track">
+                <div id="yppSubBar" class="progress-fill" style="width: 2%; background: var(--sage);"></div>
+              </div>
+            </div>
+            <div>
+              <div class="progress-row">
+                <span>Watch Hours (28d)</span>
+                <span id="yppWhText">0.0 / 4,000 hrs</span>
+              </div>
+              <div class="progress-track">
+                <div id="yppWhBar" class="progress-fill" style="width: 1%; background: var(--amber);"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="roster-title">Episode 1–5 Pipeline</div>
+          <div id="queueList" class="queue-list"></div>
+
+          <div class="roster-title">Shortcut Ruang Kerja</div>
+          <div class="quick-links">
+            <a id="linkStudio" class="quick-link" href="https://studio.youtube.com/channel/UCJ3lB8pncIka4keaOkcQfWA/videos/upload" target="_blank" rel="noopener">YouTube Studio ↗</a>
+            <a id="linkActions" class="quick-link" href="https://github.com/Gunu2/ink-explainer-maker/actions/workflows/youtube_autopilot.yml" target="_blank" rel="noopener">GitHub Robot ↗</a>
+            <a id="linkDrive" class="quick-link" href="https://drive.google.com/drive/folders/1atmOgvEnhNumOuYzU7V357RujzuSo_q2" target="_blank" rel="noopener">Google Drive ↗</a>
+            <a id="linkChannel" class="quick-link" href="https://www.youtube.com/channel/UCJ3lB8pncIka4keaOkcQfWA" target="_blank" rel="noopener">Channel Live ↗</a>
+          </div>
+        </section>
+      </div>
+    </aside>
+  </main>
+
+  <script src="office.js"></script>
+</body>
+</html>
