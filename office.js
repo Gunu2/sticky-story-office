@@ -28,6 +28,7 @@ const STATIONS = {
   audioDesk:     { x: 928, y: 158, sit: true,  face: -1, room: "Sound Booth",       action: "SITTING_WORK",  prop: "headphones" },
   shortsDesk:    { x: 536, y: 544, sit: true,  face: 1,  room: "Shorts Studio",     action: "SITTING_WORK",  prop: "phone" },
   autopilotDesk: { x: 902, y: 544, sit: true,  face: 1,  room: "Autopilot Ops",     action: "SITTING_WORK",  prop: "tablet" },
+  viralLabDesk:  { x: 650, y: 342, sit: true,  face: 1,  room: "Viral Research Lab",action: "SITTING_WORK",  prop: "tablet" },
 
   whiteboard:    { x: 438, y: 318, sit: false, face: 1,  room: "Storyboard Board",  action: "WHITEBOARD",    prop: "marker" },
   coffeeBar:     { x: 126, y: 520, sit: false, face: -1, room: "Coffee Bar",        action: "COFFEE_BREW",   prop: "mug" },
@@ -39,11 +40,29 @@ const STATIONS = {
   huddle1:       { x: 214, y: 312, sit: true,  face: 1,  room: "Huddle Table",      action: "MEETING",       prop: "none" },
   huddle2:       { x: 286, y: 312, sit: true,  face: -1, room: "Huddle Table",      action: "MEETING",       prop: "none" },
   huddle3:       { x: 214, y: 392, sit: true,  face: 1,  room: "Huddle Table",      action: "MEETING",       prop: "none" },
-  huddle4:       { x: 286, y: 392, sit: true,  face: -1, room: "Huddle Table",      action: "MEETING",       prop: "tablet" }
+  huddle4:       { x: 286, y: 392, sit: true,  face: -1, room: "Huddle Table",      action: "MEETING",       prop: "tablet" },
+  huddle5:       { x: 350, y: 352, sit: true,  face: -1, room: "Huddle Table",      action: "MEETING",       prop: "script" }
 };
 
-// Living Stick-Figure AI Studio Crew
+// Living Stick-Figure AI Studio Crew (6 Agents!)
 const AGENTS = [
+  {
+    id: "zara",
+    name: "Zara",
+    gender: "female",
+    role: "Viral Story Researcher (Billion-View Lab)",
+    homeStation: "viralLabDesk",
+    huddleSeat: "huddle5",
+    color: "#d9385a",
+    accessory: "scarf",
+    sprintLabel: "Viral Story Bank (Ep. 5–12)",
+    progress: 94,
+    taskDesc: "Riset topik viral global CTR 92–96% (True Mystery, Heist, Hilarious History) ber-RPM US $6–$12 untuk mengejar jutaan–miliaran views & subscriber!",
+    workQuotes: ["CTR Ep.5 diprediksi 96%! 🔥", "Ep.6: Great Emu War 1932!", "Ep.7: Jual Menara Eiffel 2x!", "Riset hook 3 detik viral!"],
+    coffeeQuotes: ["Bawa ide viral sambil ngopi ☕", "Trend true mystery US naik!", "Shorts -> Full funnel 10x!"],
+    meetingQuotes: ["Ini daftar 8 cerita miliaran views!", "Ep. 5–12 sudah ter-ranking!", "Hook 3 detik wajib bikin penasaran!"],
+    boardQuotes: ["Skor CTR 96 · Retensi 95!", "Ep. 6 lanjut Great Emu War!"]
+  },
   {
     id: "nadia",
     name: "Nadia",
@@ -53,12 +72,12 @@ const AGENTS = [
     huddleSeat: "huddle0",
     color: "#c45530",
     accessory: "scarf",
-    sprintLabel: "Ep. 5 Circleville Script",
-    progress: 64,
-    taskDesc: "Menyusun riset arsip Ohio 1976 & naskah 3-Act Episode 5 (The Circleville Letters) + hook 50 detik untuk Short.",
-    workQuotes: ["Riset surat Circleville...", "Cek fakta arsip 1976!", "Nulis plot twist Act 3", "Hook 5 detik pertama!"],
+    sprintLabel: "Ep. 5 Circleville Script (DONE)",
+    progress: 100,
+    taskDesc: "Menyusun riset arsip Ohio 1976 & naskah 18 scene Episode 5 (The Circleville Letters) + hook 47 detik untuk Short.",
+    workQuotes: ["Naskah Ep. 5 selesai 100%! ✓", "18 scene + 12 fakta terverifikasi", "Siap riset Ep. 6 Emu War!", "Hook 5 detik pertama!"],
     coffeeQuotes: ["Espresso dulu biar tajam ☕", "Ide twist muncul pas ngopi!", "Refill kopi dulu~"],
-    meetingQuotes: ["Twist Ep. 5 di penjara!", "Penonton pasti kaget!", "3-Act sudah solid!"],
+    meetingQuotes: ["Twist Ep. 5 di sel isolasi!", "Penonton pasti kaget!", "3-Act sudah solid!"],
     boardQuotes: ["Garis merah clue #4...", "Timeline 1976 -> 1994"]
   },
   {
@@ -70,13 +89,13 @@ const AGENTS = [
     huddleSeat: "huddle1",
     color: "#345c7d",
     accessory: "beret",
-    sprintLabel: "3D Cel-Shaded Worlds",
-    progress: 82,
-    taskDesc: "Mendesain 6 dunia 3D cel-shaded 24fps, kamera sinematik, & melakukan audit visual frame-by-frame sebelum render.",
-    workQuotes: ["Atur lighting noir 3D...", "Kamera pan 24fps mulus!", "Audit framing tiap shot", "Cek shadow toon shader"],
-    coffeeQuotes: ["Mata istirahat sebentar ☕", "Ngopi sebelum render batch!", "Latte studio paling enak"],
-    meetingQuotes: ["Shot rumah Ohio siap!", "Kita bikin hujan di 3D!", "Ep. 4 audit 100% clean"],
-    boardQuotes: ["Storyboard 30 scene...", "Angle kamera close-up!"]
+    sprintLabel: "Rendering Ep. 5 24fps 3D",
+    progress: 62,
+    taskDesc: "Merender 4 dunia 3D cel-shaded Ohio (Sel Soliter, Bus Sekolah, Kantor Sheriff, Pengadilan) @ 24 fps dengan audit visual lulus 100%.",
+    workQuotes: ["Render Ep. 5 24fps jalan! 🎬", "Audit 12 shot lulus 100%!", "Sel soliter 3D berjeruji!", "Kamera pan 24fps mulus!"],
+    coffeeQuotes: ["Mata istirahat sebentar ☕", "Ngopi sambil nunggu batch render!", "Latte studio paling enak"],
+    meetingQuotes: ["Sel soliter Ohio keren banget!", "12 shot audit sudah hijau!", "Thumbnail 1-3 sudah siap!"],
+    boardQuotes: ["Storyboard 18 scene...", "Angle kamera close-up!"]
   },
   {
     id: "sora",
@@ -87,12 +106,12 @@ const AGENTS = [
     huddleSeat: "huddle2",
     color: "#7b4b8a",
     accessory: "headphones",
-    sprintLabel: "edge-tts & -14 LUFS Mix",
-    progress: 91,
-    taskDesc: "Menghasilkan narasi natural AndrewNeural, sinkronisasi bibir WordBoundary, dan mastering audio -14 LUFS bebas suara robot.",
-    workQuotes: ["Sync mulut WordBoundary...", "Mastering -14 LUFS ✓", "Scoring piano misteri", "Zero robotic TTS check"],
+    sprintLabel: "Ep. 5 edge-tts & SRT (DONE)",
+    progress: 100,
+    taskDesc: "Narasi natural AndrewNeural 9.97 menit + 46.8s Short + WordBoundary lip-sync & captions.srt sudah selesai 100% tanpa suara robot!",
+    workQuotes: ["Audio Ep. 5 (9.97m) DONE ✓", "Short 46.8s lip-sync ready!", "Mastering -14 LUFS ✓", "Zero robotic TTS verified"],
     coffeeQuotes: ["Teh hangat buat telinga ☕", "Break 2 menit dari booth~", "Cek playlist musik CC0"],
-    meetingQuotes: ["Suara narator makin hidup!", "SFX ketukan pintu pas!", "Audio Ep. 4 sudah jernih"],
+    meetingQuotes: ["Suara narator makin hidup!", "SRT Ep. 5 sudah selesai!", "Audio Ep. 5 jernih banget!"],
     boardQuotes: ["Tandai jeda dramatis...", "Cue musik klimaks!"]
   },
   {
@@ -104,13 +123,13 @@ const AGENTS = [
     huddleSeat: "huddle3",
     color: "#2f7553",
     accessory: "hoodie",
-    sprintLabel: "9:16 Viral Reels Engine",
-    progress: 88,
-    taskDesc: "Memotong trailer 9:16 24fps dari tiap episode 3D. 4/4 Shorts sudah tayang dan menyumbang 124 views (86% traffic channel!).",
-    workQuotes: ["Napoleon Short 69 views! 🔥", "Potong hook 9:16 cepat!", "Tes kontras Thumbnail 1", "Caption kuning nge-pop!"],
-    coffeeQuotes: ["Kopi es buat edit kilat ☕", "Cek tren Shorts US...", "Siap bikin trailer Ep. 5!"],
-    meetingQuotes: ["Shorts bawa 86% views!", "Tautkan Related Video ya!", "Short Ep. 4 sudah public!"],
-    boardQuotes: ["Rasio CTR target > 6%!", "Judul < 60 huruf!"]
+    sprintLabel: "Ep. 5 9:16 Short & Thumbs",
+    progress: 78,
+    taskDesc: "Merender Short vertikal 9:16 24fps Episode 5 + 3 Thumbnail CTR tinggi untuk menyedot traffic ke video Full 16:9.",
+    workQuotes: ["Render Short 9:16 Ep. 5! 📱", "Napoleon Short 69 views! 🔥", "3 Thumbnail Ep. 5 mantap!", "Caption kuning nge-pop!"],
+    coffeeQuotes: ["Kopi es buat edit kilat ☕", "Cek tren Shorts US...", "Short Ep. 5 siap meluncur!"],
+    meetingQuotes: ["Shorts bawa 86% views!", "Tautkan Related Video ya!", "Short Ep. 5 lagi dirender!"],
+    boardQuotes: ["Rasio CTR target > 8%!", "Judul < 60 huruf!"]
   },
   {
     id: "nova",
@@ -121,12 +140,12 @@ const AGENTS = [
     huddleSeat: "huddle4",
     color: "#c77d1a",
     accessory: "visor",
-    sprintLabel: "Daily 22:00 WIB Monitor",
+    sprintLabel: "Auto-Upload Ep. 5 Standby",
     progress: 96,
-    taskDesc: "Terhubung resmi via OAuth2 ke @Stickystory-r1h. Menarik statistik YouTube Studio tiap hari jam 22:00 WIB & menjaga anti-dobel Ep. 1–4.",
-    workQuotes: ["OAuth2 LIVE · 8 video ✓", "Anti-dobel Ep. 1-4 aktif!", "Ep. 4 Full masih private!", "Tarik laporan YPP harian"],
+    taskDesc: "Terhubung resmi via OAuth2 ke @Stickystory-r1h. Begitu Raka & Bima selesai render Ep. 5, langsung auto-upload Full + Short ke YouTube Studio!",
+    workQuotes: ["Siap auto-upload Ep. 5! 🚀", "OAuth2 LIVE · 8 video ✓", "Anti-dobel Ep. 1-4 aktif!", "Tarik laporan YPP harian"],
     coffeeQuotes: ["Charging di Coffee Bar ⚡", "Cek kuota YouTube API...", "Server cloud dingin & aman"],
-    meetingQuotes: ["Publish Ep. 4 Full yuk!", "Cron 22:00 WIB standby!", "Data live sudah sinkron!"],
+    meetingQuotes: ["Begitu render kelar, langsung upload!", "Cron 22:00 WIB standby!", "Data live sudah sinkron!"],
     boardQuotes: ["Target: 1.000 Subs!", "Jalan menuju 4.000 jam!"]
   }
 ];
@@ -141,7 +160,7 @@ AGENTS.forEach((a, idx) => {
   a.stationKey = a.homeStation;
   a.path = [];
   a.speed = 1.65 + (idx % 3) * 0.14;
-  a.timer = 150 + idx * 75;
+  a.timer = 140 + idx * 65;
   a.bubble = a.workQuotes[0];
   a.bubbleTimer = 260;
   a.carryProp = st.prop;
@@ -149,16 +168,16 @@ AGENTS.forEach((a, idx) => {
   a.workPhase = idx * 0.8;
 });
 
-// Start Nadia actively walking from Huddle Table -> Writers' Alcove, and Bima grabbing coffee!
-AGENTS[0].x = 260;
-AGENTS[0].y = 330;
-sendAgentToStation(AGENTS[0], "writerDesk", "Bawa naskah Ep. 5 ke meja!");
-AGENTS[3].x = 126;
-AGENTS[3].y = 520;
-AGENTS[3].state = "COFFEE_BREW";
-AGENTS[3].stationKey = "coffeeBar";
-AGENTS[3].timer = 110;
-AGENTS[3].bubble = "Kopi dulu sebelum edit Short ☕";
+// Start Zara walking to pitch Ep. 6 to Nadia, and Bima grabbing coffee!
+AGENTS[0].x = 438;
+AGENTS[0].y = 318;
+sendAgentToStation(AGENTS[0], "viralLabDesk", "Riset 8 topik viral miliaran views! 🔥");
+AGENTS[4].x = 126;
+AGENTS[4].y = 520;
+AGENTS[4].state = "COFFEE_BREW";
+AGENTS[4].stationKey = "coffeeBar";
+AGENTS[4].timer = 110;
+AGENTS[4].bubble = "Kopi dulu sebelum render Short Ep. 5 ☕";
 
 // Studio Cat "Ink" — sleeps on lounge rug and occasionally wanders!
 const STUDIO_CAT = {
@@ -767,22 +786,9 @@ function drawOfficeFurniture(pal) {
   ctx.fillStyle = "#2f7553";
   ctx.fillRect(416, 314, 30, 3);
 
-  // 4b. Central Studio Archive Bookshelf, Episode Display & Water Cooler
-  // Wooden archive credenza with colorful history books
-  ctx.fillStyle = "rgba(34,28,24,0.12)";
-  drawRoundedRect(566, 319, 152, 34, 6);
-  ctx.fill();
-  ctx.fillStyle = "#9c7046";
-  ctx.strokeStyle = "#624328";
-  ctx.lineWidth = 2;
-  drawRoundedRect(562, 314, 152, 34, 6);
-  ctx.fill();
-  ctx.stroke();
-  const bookColors = ["#c45530", "#345c7d", "#2f7553", "#d98e2b", "#7b4b8a", "#c45530", "#345c7d", "#2f7553"];
-  bookColors.forEach((bc, bi) => {
-    ctx.fillStyle = bc;
-    ctx.fillRect(574 + bi * 16, 321, 11, 20);
-  });
+  // 4b. Central Viral Research Lab (Zara's Desk!), Episode Display & Water Cooler
+  drawChair(650, 342, "#d9385a");
+  drawDeskUnit(588, 358, 126, 42, "autopilot", pal);
 
   // Episode 1-4 Mini Wall Display Table (showing published episodes!)
   ctx.fillStyle = "#f9f4e8";
@@ -1358,11 +1364,29 @@ function renderVideos() {
   `).join("");
 }
 
+function renderViralBank() {
+  const el = document.getElementById("viralList");
+  if (!el || !studioData || !studioData.viral_stories) return;
+  el.innerHTML = studioData.viral_stories.map((s) => `
+    <article class="video-card ${s.status === "PRODUCING NOW" ? "is-private" : ""}">
+      <div class="video-head">
+        <span class="video-title">${s.slot} · ${s.title}</span>
+        <span class="video-views">CTR ${s.ctr}</span>
+      </div>
+      <div class="video-meta">
+        <span class="tag">${s.pillar}</span>
+        <span class="tag">RPM ${s.rpm}</span>
+        <span class="tag ${s.status === "PRODUCING NOW" ? "priv" : ""}">${s.status}</span>
+      </div>
+    </article>
+  `).join("");
+}
+
 function renderQueue() {
   if (!studioData) return;
   document.getElementById("queueList").innerHTML = studioData.queue.map((q) => {
     const cls = q.status === "uploaded" ? "uploaded" : q.status === "ready_to_publish" ? "ready" : "next";
-    const lbl = q.status === "uploaded" ? "UPLOADED ✓" : q.status === "ready_to_publish" ? "PUBLISH NOW" : "NEXT EPISODE";
+    const lbl = q.status === "uploaded" ? "UPLOADED ✓" : q.status === "ready_to_publish" ? "PUBLISH NOW" : "PRODUCING";
     return `
       <div class="queue-item">
         <div class="queue-top">
@@ -1402,6 +1426,7 @@ async function loadStudioStatus() {
       document.getElementById("privateAlertLink").href = `https://youtu.be/${privVid.id}`;
     }
 
+    renderViralBank();
     renderVideos();
     renderQueue();
   } catch (err) {

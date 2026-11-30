@@ -104,10 +104,11 @@
 
     <!-- Right Crew Inspector & Live YouTube Panel -->
     <aside class="side-panel" aria-label="Studio Crew and Channel Control Panel">
-      <nav class="panel-tabs" role="tablist">
-        <button class="panel-tab active" data-panel="crew" role="tab" aria-selected="true">Crew (5)</button>
-        <button class="panel-tab" data-panel="channel" role="tab" aria-selected="false">YouTube (8)</button>
-        <button class="panel-tab" data-panel="queue" role="tab" aria-selected="false">Queue &amp; YPP</button>
+      <nav class="panel-tabs" role="tablist" style="grid-template-columns: repeat(4, 1fr);">
+        <button class="panel-tab active" data-panel="crew" role="tab" aria-selected="true">Crew (6)</button>
+        <button class="panel-tab" data-panel="viral" role="tab" aria-selected="false">Viral (8)</button>
+        <button class="panel-tab" data-panel="channel" role="tab" aria-selected="false">YT (8)</button>
+        <button class="panel-tab" data-panel="queue" role="tab" aria-selected="false">Queue</button>
       </nav>
 
       <div class="panel-body">
@@ -116,22 +117,22 @@
           <div class="inspector-card">
             <div class="inspector-top">
               <div>
-                <h2 id="inspName" class="inspector-name">Nova</h2>
-                <div id="inspRole" class="inspector-role">YouTube Autopilot AI · Mission Desk</div>
+                <h2 id="inspName" class="inspector-name">Zara</h2>
+                <div id="inspRole" class="inspector-role">Viral Story Researcher · Billion-View Lab</div>
               </div>
               <span id="inspState" class="state-badge">WORKING</span>
             </div>
 
             <p id="inspTask" class="inspector-task">
-              Memantau channel @Stickystory-r1h via OAuth2 resmi, menjaga anti-dobel Ep. 1–4, dan siap upload Ep. 5 otomatis jam 22:00 WIB.
+              Meneliti cerita nyata high-CTR (92–96%) untuk target jutaan–miliaran views &amp; subscriber global, lalu mengantrekan Ep. 5–12 otomatis ke tim produksi!
             </p>
 
             <div class="progress-row">
               <span id="inspSprintLabel">Current Sprint</span>
-              <span id="inspPct">76%</span>
+              <span id="inspPct">94%</span>
             </div>
             <div class="progress-track">
-              <div id="inspFill" class="progress-fill" style="width: 76%"></div>
+              <div id="inspFill" class="progress-fill" style="width: 94%"></div>
             </div>
 
             <div class="command-grid">
@@ -142,11 +143,20 @@
             </div>
           </div>
 
-          <div class="roster-title">Studio Crew Roster</div>
+          <div class="roster-title">Studio Crew Roster (6 Agents)</div>
           <div id="rosterList" class="roster-list"></div>
         </section>
 
-        <!-- TAB 2: LIVE YOUTUBE VIDEOS -->
+        <!-- TAB 2: ZARA'S VIRAL STORY BANK -->
+        <section id="panel-viral" class="panel-section hidden">
+          <div class="ypp-box" style="margin-bottom: 12px;">
+            <div class="ypp-title">🔥 Zara's Billion-View Viral Formula</div>
+            <div class="queue-detail">0–3 detik curiosity gap → 3-Act plot twist nyata (RPM US $6–$12) → auto 9:16 Short funnel ke video panjang!</div>
+          </div>
+          <div id="viralList" class="video-list"></div>
+        </section>
+
+        <!-- TAB 3: LIVE YOUTUBE VIDEOS -->
         <section id="panel-channel" class="panel-section hidden">
           <div class="filter-bar">
             <button class="filter-pill active" data-vfilter="all">Semua (8)</button>
