@@ -55,13 +55,13 @@ const AGENTS = [
     huddleSeat: "huddle5",
     color: "#d9385a",
     accessory: "scarf",
-    sprintLabel: "Viral Story Bank (Ep. 6 Active)",
-    progress: 96,
-    taskDesc: "Riset topik viral global CTR 92–96%! Ep. 5 sudah PUBLIC, sekarang Ep. 6 (The Great Emu War 1932) sedang digarap untuk ledakkan views komedi sejarah!",
-    workQuotes: ["Ep.6: Great Emu War jalan! 🔥", "Denver Short tembus 187 views!", "Ep.7: Jual Menara Eiffel 2x!", "667 views total (+2x lipat!)"],
-    coffeeQuotes: ["Bawa ide Ep. 7 sambil ngopi ☕", "Trend komedi sejarah US naik!", "Shorts -> Full funnel 10x!"],
-    meetingQuotes: ["Ep. 6 Great Emu War pasti ngakak!", "Shorts Ep. 1-4 semua >100 views!", "Hook 3 detik wajib bikin penasaran!"],
-    boardQuotes: ["Skor CTR 95 · Retensi 92!", "Ep. 7 lanjut Eiffel Tower!"]
+    sprintLabel: "Viral Bank (Ep. 7 Eiffel Next)",
+    progress: 100,
+    taskDesc: "Ep. 6 (The Great Emu War 1932) SUDAH DI-UPLOAD ke YouTube Studio! Sekarang Zara menyiapkan riset Ep. 7 (Pria yang Menjual Menara Eiffel 2x, 1925 — CTR 94%)!",
+    workQuotes: ["Ep. 6 Emu War UPLOADED! 🎉", "Ep. 7: Jual Menara Eiffel 2x!", "669 views & 12 video aktif!", "Denver Short tembus 187 views!"],
+    coffeeQuotes: ["Bawa ide Ep. 7 sambil ngopi ☕", "Trend heist & komedi sejarah naik!", "Shorts -> Full funnel 10x!"],
+    meetingQuotes: ["Ep. 7 Victor Lustig pasti viral!", "Shorts Ep. 1-4 semua >100 views!", "Hook 3 detik wajib bikin penasaran!"],
+    boardQuotes: ["Ep. 6 ✓ · Ep. 7 CTR 94%!", "Target: 10.000 views pertama!"]
   },
   {
     id: "nadia",
@@ -72,13 +72,13 @@ const AGENTS = [
     huddleSeat: "huddle0",
     color: "#c45530",
     accessory: "scarf",
-    sprintLabel: "Ep. 6 Great Emu War Script",
+    sprintLabel: "Ep. 6 Done ✓ · Prep Ep. 7",
     progress: 100,
-    taskDesc: "Menyusun 12 fakta sejarah Australia 1932 & naskah 16 scene Episode 6 (The Great Emu War) + naskah Short 47 detik!",
-    workQuotes: ["Naskah Ep. 6 selesai 100%! ✓", "16 scene komedi + 12 fakta!", "Emu lari 50 km/jam ngalahin truk!", "Hook 3 detik paling kocak!"],
-    coffeeQuotes: ["Espresso dulu biar tajam ☕", "Ide joke muncul pas ngopi!", "Refill kopi dulu~"],
-    meetingQuotes: ["Adegan senapan macet kocak banget!", "Parlemen Australia ikut ngakak!", "3-Act Ep. 6 sudah solid!"],
-    boardQuotes: ["Skor: Emu 2 · Tentara 0!", "Timeline Nov–Des 1932"]
+    taskDesc: "16 scene & 12 fakta sejarah Ep. 6 (The Great Emu War) sudah live di Studio! Mulai meriset arsip Paris 1925 untuk Ep. 7 (Victor Lustig).",
+    workQuotes: ["Ep. 6 Emu War beres 100%! ✓", "Riset Paris 1925 untuk Ep. 7!", "Victor Lustig jual besi tua Eiffel!", "Hook 3 detik paling kocak!"],
+    coffeeQuotes: ["Espresso dulu buat naskah Ep. 7 ☕", "Ide twist muncul pas ngopi!", "Refill kopi dulu~"],
+    meetingQuotes: ["Ep. 6 sudah mendarat di Studio!", "Paris 1925 penuh intrik lucu!", "3-Act Ep. 7 lagi disusun!"],
+    boardQuotes: ["Ep. 6: Emu 2 · Tentara 0 ✓", "Next: Paris 1925 Heist"]
   },
   {
     id: "raka",
@@ -89,13 +89,13 @@ const AGENTS = [
     huddleSeat: "huddle1",
     color: "#345c7d",
     accessory: "beret",
-    sprintLabel: "Building Ep. 6 Outback 3D",
-    progress: 48,
-    taskDesc: "Membangun 4 dunia 3D Australia 1932 (Ladang Gandum, Parlemen Canberra, Bendungan Campion, Truk Outback) + karakter Emu 24 fps!",
-    workQuotes: ["Bangun dunia Outback 3D! 🎬", "Animasi truk kejar 20.000 Emu!", "Audit visual 12 shot wajib!", "Kamera pan 24fps mulus!"],
-    coffeeQuotes: ["Mata istirahat sebentar ☕", "Ngopi sebelum render batch!", "Latte studio paling enak"],
-    meetingQuotes: ["Truk 1932 goyang di Outback!", "Burung Emu lari ngebut 3D!", "Ep. 5 sudah tayang public!"],
-    boardQuotes: ["Storyboard 16 scene Ep. 6...", "Angle kamera close-up Emu!"]
+    sprintLabel: "Ep. 6 24fps Master Done ✓",
+    progress: 100,
+    taskDesc: "16 scene Full 16:9 24fps Ep. 6 (8,49 menit, 484 MB, zero error!) sudah rampung & di-upload! Siap desain dunia Paris 1925 untuk Ep. 7!",
+    workQuotes: ["Master 24fps Ep. 6 100% beres! 🎬", "Zero H.264 error across 16 scenes!", "Siap bangun Menara Eiffel 3D!", "Audit 12 shot selalu wajib!"],
+    coffeeQuotes: ["Istirahat habis render 16 scene ☕", "484 MB mulus tanpa cacat!", "Latte studio paling enak"],
+    meetingQuotes: ["Truk Outback Ep. 6 mulus 24fps!", "Next: Hotel de Crillon Paris 3D!", "6 episode full sudah jadi!"],
+    boardQuotes: ["Ep. 6: 16/16 scene CLEAN ✓", "Sketsa Menara Eiffel 3D..."]
   },
   {
     id: "sora",
@@ -106,13 +106,13 @@ const AGENTS = [
     huddleSeat: "huddle2",
     color: "#7b4b8a",
     accessory: "headphones",
-    sprintLabel: "Ep. 6 edge-tts & Lip-Sync",
-    progress: 85,
-    taskDesc: "Menghasilkan narasi natural AndrewNeural untuk 16 scene Ep. 6 + Short 9:16 + WordBoundary lip-sync & mastering -14 LUFS!",
-    workQuotes: ["Sintesis audio Ep. 6 jalan! 🎙️", "WordBoundary lip-sync presisi", "Mastering -14 LUFS ✓", "Zero robotic TTS verified"],
-    coffeeQuotes: ["Teh hangat buat telinga ☕", "Break 2 menit dari booth~", "Cek musik ceria CC0"],
-    meetingQuotes: ["Tempo komedi Ep. 6 pas banget!", "Audio Ep. 6 siap masuk render!", "Zero suara robot!"],
-    boardQuotes: ["Tandai jeda punchline!", "Cue musik Outback ceria!"]
+    sprintLabel: "Ep. 6 -14 LUFS Mastered ✓",
+    progress: 100,
+    taskDesc: "Narasi AndrewNeural + WordBoundary lip-sync + mastering -14 LUFS untuk Ep. 6 Full & Short sudah terverifikasi 100%!",
+    workQuotes: ["Audio Ep. 6 -14 LUFS beres! 🎙️", "WordBoundary lip-sync presisi", "Full 8,49 mnt + Short 44,6 dtk ✓", "Zero robotic TTS verified"],
+    coffeeQuotes: ["Teh hangat habis mastering ☕", "Break 2 menit dari booth~", "Cek musik jazz Paris untuk Ep. 7"],
+    meetingQuotes: ["Tempo komedi Ep. 6 pas banget!", "Volume broadcast -14 LUFS aman!", "Zero suara robot!"],
+    boardQuotes: ["Ep. 6 Audio QC: PASS ✓", "Cue musik Paris 1925!"]
   },
   {
     id: "bima",
@@ -123,13 +123,13 @@ const AGENTS = [
     huddleSeat: "huddle3",
     color: "#2f7553",
     accessory: "hoodie",
-    sprintLabel: "Ep. 6 Short & 3 Thumbnails",
-    progress: 70,
-    taskDesc: "4 Shorts sudah tembus 100–187 views! Sekarang menyiapkan Short 9:16 Ep. 6 (Australia vs 20.000 Emus) + 3 Thumbnail HD!",
-    workQuotes: ["Denver Short 187 views + 8 likes! 🔥", "Siapkan Short 9:16 Ep. 6!", "3 Thumbnail Emu War mantap!", "Caption kuning nge-pop!"],
-    coffeeQuotes: ["Kopi es buat edit kilat ☕", "4 Shorts tembus 100+ views!", "Short Ep. 6 siap meluncur!"],
-    meetingQuotes: ["Shorts bawa 92% views channel!", "Tautkan Related Video ya!", "Short Ep. 6 pasti meledak!"],
-    boardQuotes: ["Rasio CTR target > 8%!", "Judul < 60 huruf!"]
+    sprintLabel: "Ep. 6 Short & 3 Thumbs Live ✓",
+    progress: 100,
+    taskDesc: "Short 9:16 Native 3D Ep. 6 (44,6 dtk) + Thumbnail '10,000 BULLETS. BIRDS WON.' sudah di-upload Nova ke YouTube Studio!",
+    workQuotes: ["Short Ep. 6 sudah di Studio! 🔥", "Thumb 'BIRDS WON.' CTR tinggi!", "4 Shorts lama tembus 100-187 views!", "Caption kuning selalu nge-pop!"],
+    coffeeQuotes: ["Kopi es selebrasi Ep. 6 ☕", "6 Shorts 9:16 sudah lengkap!", "Siap edit Ep. 7 Eiffel Tower!"],
+    meetingQuotes: ["Shorts bawa 93% views channel!", "Tautkan Related Video Ep. 6 ya!", "Short Ep. 6 pasti meledak!"],
+    boardQuotes: ["Ep. 6 Short + 3 Thumbs ✓", "Target CTR > 8%!"]
   },
   {
     id: "nova",
@@ -140,13 +140,13 @@ const AGENTS = [
     huddleSeat: "huddle4",
     color: "#c77d1a",
     accessory: "visor",
-    sprintLabel: "667 Views · Auto-Reply Aktif 💬",
-    progress: 98,
-    taskDesc: "Cron harian 100% HIJAU 3 hari berturut-turut! 667 views, 1.5 jam tayang, komentar dibalas otomatis, & siap auto-upload Ep. 6 ke YouTube Studio!",
-    workQuotes: ["667 views · 1.5 jam tayang! 📈", "Komen Denver & Napoleon dibalas ✓", "Siap auto-upload Ep. 6! 🚀", "Email otomatis kalau error!"],
-    coffeeQuotes: ["Charging di Coffee Bar ⚡", "Cron harian 100% sukses 3 hari!", "Server cloud dingin & aman"],
-    meetingQuotes: ["10/10 video sudah PUBLIC!", "Cron 22:00 WIB standby!", "Data live Dec 3 tersinkron!"],
-    boardQuotes: ["Target: 1.000 Subs!", "Views naik 2x lipat tiap 2 hari!"]
+    sprintLabel: "Ep. 6 Uploaded · 12 Videos 🚀",
+    progress: 100,
+    taskDesc: "Run #47062131425 HIJAU dalam 54 detik! Ep. 6 Full + Short + Thumbnail + SRT otomatis mendarat di YouTube Studio (private, siap 1-klik publish)!",
+    workQuotes: ["Ep. 6 Full + Short UPLOADED! 🚀", "669 views · 12 video di Studio!", "Komen penonton dibalas otomatis ✓", "Email otomatis hanya jika error!"],
+    coffeeQuotes: ["Charging habis upload 514 MB ⚡", "Cron harian 100% HIJAU!", "Server cloud dingin & aman"],
+    meetingQuotes: ["Ep. 6 siap 1-klik Publish!", "Cron 22:00 WIB standby!", "Data live Dec 3 tersinkron!"],
+    boardQuotes: ["Target: 1.000 Subs!", "Ep. 6 ID: IdCtLLH-ds8 ✓"]
   }
 ];
 
@@ -168,16 +168,16 @@ AGENTS.forEach((a, idx) => {
   a.workPhase = idx * 0.8;
 });
 
-// Start Zara walking to pitch Ep. 6 to Nadia, and Bima grabbing coffee!
+// Start Zara walking to pitch Ep. 7 to Nadia, and Bima celebrating Ep. 6 at the Coffee Bar!
 AGENTS[0].x = 438;
 AGENTS[0].y = 318;
-sendAgentToStation(AGENTS[0], "viralLabDesk", "Riset 8 topik viral miliaran views! 🔥");
+sendAgentToStation(AGENTS[0], "viralLabDesk", "Ep. 6 beres! Lanjut pitch Ep. 7 Eiffel Tower! 🔥");
 AGENTS[4].x = 126;
 AGENTS[4].y = 520;
 AGENTS[4].state = "COFFEE_BREW";
 AGENTS[4].stationKey = "coffeeBar";
 AGENTS[4].timer = 110;
-AGENTS[4].bubble = "Kopi dulu sebelum render Short Ep. 5 ☕";
+AGENTS[4].bubble = "Kopi selebrasi Short Ep. 6 sudah di Studio! ☕";
 
 // Studio Cat "Ink" — sleeps on lounge rug and occasionally wanders!
 const STUDIO_CAT = {
@@ -343,7 +343,7 @@ function updateAgents() {
         } else if (roll < 0.80) {
           sendAgentToStation(a, a.id === "nova" ? "serverRack" : "whiteboard", a.id === "nova" ? "Cek Cloud Server..." : "Cek Storyboard!");
         } else {
-          sendAgentToStation(a, a.huddleSeat, "Diskusi Ep. 5 yuk!");
+          sendAgentToStation(a, a.huddleSeat, "Diskusi Ep. 7 Eiffel yuk!");
         }
       }
     }
@@ -810,7 +810,7 @@ function drawOfficeFurniture(pal) {
   ctx.textAlign = "left";
   ctx.fillStyle = "#685d53";
   ctx.font = "600 9px 'Plus Jakarta Sans', sans-serif";
-  ctx.fillText("4 Episodes + 4 Shorts Live · Ep. 5 Next", 768, 357);
+  ctx.fillText("6 Episodes + 6 Shorts Live · Ep. 7 Next", 768, 357);
 
   // Water Cooler
   ctx.fillStyle = "#eef6fb";
@@ -1266,8 +1266,8 @@ document.querySelectorAll(".cmd-btn").forEach((btn) => {
 
 // Top Studio Actions
 document.getElementById("allHandsBtn").addEventListener("click", () => {
-  AGENTS.forEach((a) => sendAgentToStation(a, a.huddleSeat, "All-hands Ep. 5!"));
-  logActivity("Semua 5 agent berkumpul di Huddle Table untuk brainstorming Episode 5!");
+  AGENTS.forEach((a) => sendAgentToStation(a, a.huddleSeat, "All-hands Ep. 7!"));
+  logActivity("Semua 6 agent berkumpul di Huddle Table untuk brainstorming Episode 7 (Eiffel Tower 1925)!");
 });
 
 document.getElementById("backToWorkBtn").addEventListener("click", () => {
