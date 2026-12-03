@@ -55,13 +55,13 @@ const AGENTS = [
     huddleSeat: "huddle5",
     color: "#d9385a",
     accessory: "scarf",
-    sprintLabel: "Viral Story Bank (Ep. 5–12)",
-    progress: 94,
-    taskDesc: "Riset topik viral global CTR 92–96% (True Mystery, Heist, Hilarious History) ber-RPM US $6–$12 untuk mengejar jutaan–miliaran views & subscriber!",
-    workQuotes: ["CTR Ep.5 diprediksi 96%! 🔥", "Ep.6: Great Emu War 1932!", "Ep.7: Jual Menara Eiffel 2x!", "Riset hook 3 detik viral!"],
-    coffeeQuotes: ["Bawa ide viral sambil ngopi ☕", "Trend true mystery US naik!", "Shorts -> Full funnel 10x!"],
-    meetingQuotes: ["Ini daftar 8 cerita miliaran views!", "Ep. 5–12 sudah ter-ranking!", "Hook 3 detik wajib bikin penasaran!"],
-    boardQuotes: ["Skor CTR 96 · Retensi 95!", "Ep. 6 lanjut Great Emu War!"]
+    sprintLabel: "Viral Story Bank (Ep. 6 Active)",
+    progress: 96,
+    taskDesc: "Riset topik viral global CTR 92–96%! Ep. 5 sudah PUBLIC, sekarang Ep. 6 (The Great Emu War 1932) sedang digarap untuk ledakkan views komedi sejarah!",
+    workQuotes: ["Ep.6: Great Emu War jalan! 🔥", "Denver Short tembus 187 views!", "Ep.7: Jual Menara Eiffel 2x!", "667 views total (+2x lipat!)"],
+    coffeeQuotes: ["Bawa ide Ep. 7 sambil ngopi ☕", "Trend komedi sejarah US naik!", "Shorts -> Full funnel 10x!"],
+    meetingQuotes: ["Ep. 6 Great Emu War pasti ngakak!", "Shorts Ep. 1-4 semua >100 views!", "Hook 3 detik wajib bikin penasaran!"],
+    boardQuotes: ["Skor CTR 95 · Retensi 92!", "Ep. 7 lanjut Eiffel Tower!"]
   },
   {
     id: "nadia",
@@ -72,13 +72,13 @@ const AGENTS = [
     huddleSeat: "huddle0",
     color: "#c45530",
     accessory: "scarf",
-    sprintLabel: "Ep. 5 Circleville Script (DONE)",
+    sprintLabel: "Ep. 6 Great Emu War Script",
     progress: 100,
-    taskDesc: "Menyusun riset arsip Ohio 1976 & naskah 18 scene Episode 5 (The Circleville Letters) + hook 47 detik untuk Short.",
-    workQuotes: ["Naskah Ep. 5 selesai 100%! ✓", "18 scene + 12 fakta terverifikasi", "Siap riset Ep. 6 Emu War!", "Hook 5 detik pertama!"],
-    coffeeQuotes: ["Espresso dulu biar tajam ☕", "Ide twist muncul pas ngopi!", "Refill kopi dulu~"],
-    meetingQuotes: ["Twist Ep. 5 di sel isolasi!", "Penonton pasti kaget!", "3-Act sudah solid!"],
-    boardQuotes: ["Garis merah clue #4...", "Timeline 1976 -> 1994"]
+    taskDesc: "Menyusun 12 fakta sejarah Australia 1932 & naskah 16 scene Episode 6 (The Great Emu War) + naskah Short 47 detik!",
+    workQuotes: ["Naskah Ep. 6 selesai 100%! ✓", "16 scene komedi + 12 fakta!", "Emu lari 50 km/jam ngalahin truk!", "Hook 3 detik paling kocak!"],
+    coffeeQuotes: ["Espresso dulu biar tajam ☕", "Ide joke muncul pas ngopi!", "Refill kopi dulu~"],
+    meetingQuotes: ["Adegan senapan macet kocak banget!", "Parlemen Australia ikut ngakak!", "3-Act Ep. 6 sudah solid!"],
+    boardQuotes: ["Skor: Emu 2 · Tentara 0!", "Timeline Nov–Des 1932"]
   },
   {
     id: "raka",
@@ -89,13 +89,13 @@ const AGENTS = [
     huddleSeat: "huddle1",
     color: "#345c7d",
     accessory: "beret",
-    sprintLabel: "Rendering Ep. 5 24fps 3D",
-    progress: 62,
-    taskDesc: "Merender 4 dunia 3D cel-shaded Ohio (Sel Soliter, Bus Sekolah, Kantor Sheriff, Pengadilan) @ 24 fps dengan audit visual lulus 100%.",
-    workQuotes: ["Render Ep. 5 24fps jalan! 🎬", "Audit 12 shot lulus 100%!", "Sel soliter 3D berjeruji!", "Kamera pan 24fps mulus!"],
-    coffeeQuotes: ["Mata istirahat sebentar ☕", "Ngopi sambil nunggu batch render!", "Latte studio paling enak"],
-    meetingQuotes: ["Sel soliter Ohio keren banget!", "12 shot audit sudah hijau!", "Thumbnail 1-3 sudah siap!"],
-    boardQuotes: ["Storyboard 18 scene...", "Angle kamera close-up!"]
+    sprintLabel: "Building Ep. 6 Outback 3D",
+    progress: 48,
+    taskDesc: "Membangun 4 dunia 3D Australia 1932 (Ladang Gandum, Parlemen Canberra, Bendungan Campion, Truk Outback) + karakter Emu 24 fps!",
+    workQuotes: ["Bangun dunia Outback 3D! 🎬", "Animasi truk kejar 20.000 Emu!", "Audit visual 12 shot wajib!", "Kamera pan 24fps mulus!"],
+    coffeeQuotes: ["Mata istirahat sebentar ☕", "Ngopi sebelum render batch!", "Latte studio paling enak"],
+    meetingQuotes: ["Truk 1932 goyang di Outback!", "Burung Emu lari ngebut 3D!", "Ep. 5 sudah tayang public!"],
+    boardQuotes: ["Storyboard 16 scene Ep. 6...", "Angle kamera close-up Emu!"]
   },
   {
     id: "sora",
@@ -106,13 +106,13 @@ const AGENTS = [
     huddleSeat: "huddle2",
     color: "#7b4b8a",
     accessory: "headphones",
-    sprintLabel: "Ep. 5 edge-tts & SRT (DONE)",
-    progress: 100,
-    taskDesc: "Narasi natural AndrewNeural 9.97 menit + 46.8s Short + WordBoundary lip-sync & captions.srt sudah selesai 100% tanpa suara robot!",
-    workQuotes: ["Audio Ep. 5 (9.97m) DONE ✓", "Short 46.8s lip-sync ready!", "Mastering -14 LUFS ✓", "Zero robotic TTS verified"],
-    coffeeQuotes: ["Teh hangat buat telinga ☕", "Break 2 menit dari booth~", "Cek playlist musik CC0"],
-    meetingQuotes: ["Suara narator makin hidup!", "SRT Ep. 5 sudah selesai!", "Audio Ep. 5 jernih banget!"],
-    boardQuotes: ["Tandai jeda dramatis...", "Cue musik klimaks!"]
+    sprintLabel: "Ep. 6 edge-tts & Lip-Sync",
+    progress: 85,
+    taskDesc: "Menghasilkan narasi natural AndrewNeural untuk 16 scene Ep. 6 + Short 9:16 + WordBoundary lip-sync & mastering -14 LUFS!",
+    workQuotes: ["Sintesis audio Ep. 6 jalan! 🎙️", "WordBoundary lip-sync presisi", "Mastering -14 LUFS ✓", "Zero robotic TTS verified"],
+    coffeeQuotes: ["Teh hangat buat telinga ☕", "Break 2 menit dari booth~", "Cek musik ceria CC0"],
+    meetingQuotes: ["Tempo komedi Ep. 6 pas banget!", "Audio Ep. 6 siap masuk render!", "Zero suara robot!"],
+    boardQuotes: ["Tandai jeda punchline!", "Cue musik Outback ceria!"]
   },
   {
     id: "bima",
@@ -123,12 +123,12 @@ const AGENTS = [
     huddleSeat: "huddle3",
     color: "#2f7553",
     accessory: "hoodie",
-    sprintLabel: "Ep. 5 9:16 Short & Thumbs",
-    progress: 78,
-    taskDesc: "Merender Short vertikal 9:16 24fps Episode 5 + 3 Thumbnail CTR tinggi untuk menyedot traffic ke video Full 16:9.",
-    workQuotes: ["Render Short 9:16 Ep. 5! 📱", "Napoleon Short 69 views! 🔥", "3 Thumbnail Ep. 5 mantap!", "Caption kuning nge-pop!"],
-    coffeeQuotes: ["Kopi es buat edit kilat ☕", "Cek tren Shorts US...", "Short Ep. 5 siap meluncur!"],
-    meetingQuotes: ["Shorts bawa 86% views!", "Tautkan Related Video ya!", "Short Ep. 5 lagi dirender!"],
+    sprintLabel: "Ep. 6 Short & 3 Thumbnails",
+    progress: 70,
+    taskDesc: "4 Shorts sudah tembus 100–187 views! Sekarang menyiapkan Short 9:16 Ep. 6 (Australia vs 20.000 Emus) + 3 Thumbnail HD!",
+    workQuotes: ["Denver Short 187 views + 8 likes! 🔥", "Siapkan Short 9:16 Ep. 6!", "3 Thumbnail Emu War mantap!", "Caption kuning nge-pop!"],
+    coffeeQuotes: ["Kopi es buat edit kilat ☕", "4 Shorts tembus 100+ views!", "Short Ep. 6 siap meluncur!"],
+    meetingQuotes: ["Shorts bawa 92% views channel!", "Tautkan Related Video ya!", "Short Ep. 6 pasti meledak!"],
     boardQuotes: ["Rasio CTR target > 8%!", "Judul < 60 huruf!"]
   },
   {
@@ -140,13 +140,13 @@ const AGENTS = [
     huddleSeat: "huddle4",
     color: "#c77d1a",
     accessory: "visor",
-    sprintLabel: "Auto-Upload + Reply Komen 💬",
+    sprintLabel: "667 Views · Auto-Reply Aktif 💬",
     progress: 98,
-    taskDesc: "Terhubung resmi via OAuth2 ke @Stickystory-r1h: auto-upload Ep. 5, membalas komentar penonton secara ramah (anti-spam & anti-dobel), dan kirim email otomatis HANYA kalau ada error!",
-    workQuotes: ["Balesin komen penonton! 💬", "Ep. 5 sudah auto-upload ✓", "Email otomatis kalau error!", "Pantau 10 video & 320 views"],
-    coffeeQuotes: ["Charging di Coffee Bar ⚡", "Cek komentar baru tiap hari...", "Server cloud dingin & aman"],
-    meetingQuotes: ["Komen baru dibales otomatis! 💬", "Cron 22:00 WIB standby!", "Data live sudah sinkron!"],
-    boardQuotes: ["Target: 1.000 Subs!", "Engagement naik 2x lipat!"]
+    taskDesc: "Cron harian 100% HIJAU 3 hari berturut-turut! 667 views, 1.5 jam tayang, komentar dibalas otomatis, & siap auto-upload Ep. 6 ke YouTube Studio!",
+    workQuotes: ["667 views · 1.5 jam tayang! 📈", "Komen Denver & Napoleon dibalas ✓", "Siap auto-upload Ep. 6! 🚀", "Email otomatis kalau error!"],
+    coffeeQuotes: ["Charging di Coffee Bar ⚡", "Cron harian 100% sukses 3 hari!", "Server cloud dingin & aman"],
+    meetingQuotes: ["10/10 video sudah PUBLIC!", "Cron 22:00 WIB standby!", "Data live Dec 3 tersinkron!"],
+    boardQuotes: ["Target: 1.000 Subs!", "Views naik 2x lipat tiap 2 hari!"]
   }
 ];
 
