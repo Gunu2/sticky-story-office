@@ -11,15 +11,15 @@
     "total_views": 669,
     "public_videos": 10,
     "private_videos": 2,
-    "autopilot_status": "EP. 6 UPLOADED ✓ · EP. 7 NEXT",
-    "cron_schedule_utc": "15:00",
-    "cron_schedule_wib": "22:00 WIB",
+    "autopilot_status": "AUTO-CREATE + UPLOAD 21:00 WIB 🟢",
+    "cron_schedule_utc": "14:00",
+    "cron_schedule_wib": "21:00 WIB (Auto-Create + Upload)",
     "last_run_id": "47062131425"
   },
   "links": {
     "youtube_studio": "https://studio.youtube.com/channel/UCJ3lB8pncIka4keaOkcQfWA/videos/upload",
     "youtube_channel": "https://www.youtube.com/channel/UCJ3lB8pncIka4keaOkcQfWA",
-    "github_actions": "https://github.com/Gunu2/ink-explainer-maker/actions/workflows/youtube_autopilot.yml",
+    "github_actions": "https://github.com/Gunu2/ink-explainer-maker/actions/workflows/daily_studio_factory.yml",
     "drive_folder": "https://drive.google.com/drive/folders/1atmOgvEnhNumOuYzU7V357RujzuSo_q2"
   },
   "videos": [
